@@ -6,7 +6,7 @@
 
 ### Founder & Principal Systems Architect · Kinetigor Defense Systems
 
-[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-2.7k%2B%20Downloads-FFA000?style=for-the-badge&logo=huggingface&logoColor=white)](https://huggingface.co/nyxspecter4)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-3.9k%2B%20Downloads-FFA000?style=for-the-badge&logo=huggingface&logoColor=white)](https://huggingface.co/nyxspecter4)
 [![Live Platform](https://img.shields.io/badge/Platform-bountywarz.com-00C853?style=for-the-badge)](https://bountywarz.com)
 
 <br/>
@@ -19,7 +19,7 @@
 
 ## 📌 Canonical estate orientation (marked 2026-11-14 — read this before the sections below)
 
-**Kinetigor is the public front door and CTF onboarding journey. BountyWarz is the live competitive cyber/agent-sport product inside the Kinetigor estate. Athelgard is the authorized execution, observation, and verification apparatus. MAKOTHOTH is independent AI agent testing & evaluation. The Bay is the controlled testing environment; the Assurance Desk is the customer interface. MOORPOST is the organizer; Competitive Cyber Rally is the sport; The Princetown Packet is Course 001.**
+**Kinetigor is the public front door and CTF onboarding journey. BountyWarz is the live competitive cyber/agent-sport product inside the Kinetigor estate. Athelgard is the authorized execution, observation, and verification apparatus. MAKOTHOTH is independent AI agent testing & evaluation. MOORPOST is the organizer; Competitive Cyber Rally is the sport; The Princetown Packet is Course 001.**
 
 Current live product: **THE ONE APP** at https://kinetigor.com (one bundle, aligned apexes, one identity contract). Governing gates: the three P0 issues in the `NyxSpecter4/bountywarz` repository (#1425 Atomic Journey · #1426 Time to Verified Outcome · #1427 Physical Return Loop). Sea Trial baseline: rank **#120 · 569 points · 4 human-banked flags**. Current operational gate: **one candidate completing the physical return loop** — not more instrumentation. A repository or service is not described as integrated, live, verified, or production-ready without current evidence.
 
@@ -39,7 +39,7 @@ Specialized Small Language Models (SLMs) built strictly for high-assurance cyber
 
 * **Evidence-Gated Reasoning**: Enforces a strict operational rule: *no verifiable proof, no confidence*. Eliminates hallucinations by requiring replayable validation before confirming findings.
 * **Five-Field Executive Briefing**: Translates machine telemetry, code reviews, and threat streams into standardized maintainer briefs: Claim, Blast Radius, Root Cause, Replayable Verification, and Falsification Conditions.
-* **Traction**: **2,700+ downloads** across the [Hugging Face hub](https://huggingface.co/nyxspecter4) in canonical Safetensors and quantized edge formats (GGUF / Ollama).
+* **Traction**: **3,979 downloads — 3,178 models / 801 datasets (HF API, last 30 days, pulled 2026-12-09)** across the [Hugging Face hub](https://huggingface.co/nyxspecter4) in canonical Safetensors and quantized edge formats (GGUF / Ollama).
 
 ---
 
